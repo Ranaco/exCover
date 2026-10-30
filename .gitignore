@@ -20,10 +20,12 @@ tools/inspect-classes/
 framework-device.jar
 moto-*.apk
 
-# Release signing (never commit)
+# Release signing: the root properties stay local; keys/ holds the key and a copy for other machines
 keystore.properties
 *.jks
 *.keystore
+!keys/keystore.properties
+!keys/*.jks
 
 # The Gradle wrapper must ship so clones can build
 !gradle/wrapper/gradle-wrapper.jar
